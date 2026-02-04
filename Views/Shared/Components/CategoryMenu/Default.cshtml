@@ -1,0 +1,70 @@
+@model IEnumerable<Mln111.Models.Category>
+
+<div class="sidebar-menu">
+    @foreach (var category in Model)
+    {
+        <div class="menu-group">
+            <h3 class="menu-header">@category.Name</h3>
+            @if (category.InverseParent != null && category.InverseParent.Any())
+            {
+                <ul class="menu-list">
+                    @foreach (var subItem in category.InverseParent.OrderBy(x => x.DisplayOrder))
+                    {
+                        <li>
+                            <a href="/Articles/ByCategory?id=@subItem.Id" class="menu-link">
+                                <i class="fa fa-square-full small"></i> @subItem.Name
+                            </a>
+                        </li>
+                    }
+                </ul>
+            }
+        </div>
+    }
+</div>
+
+<style>
+    .sidebar-menu {
+        background-color: #3b2314; /* Dark brown background from screenshot */
+        color: #eebb88; /* Gold/yellow text */
+        padding: 5px;
+        border-right: 2px solid #5d3a22;
+        min-height: 100vh;
+    }
+    .menu-header {
+        background: url('/images/header-bg.png') no-repeat; /* Fallback or visual style */
+        background-color: #2a180d;
+        color: #dba66e;
+        padding: 10px;
+        margin-top: 10px;
+        font-family: serif;
+        font-weight: bold;
+        text-transform: uppercase;
+        border-top: 1px solid #754c29;
+        border-bottom: 1px solid #754c29;
+    }
+    .menu-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .menu-list li {
+        border-bottom: 1px solid #4a2e1d;
+    }
+    .menu-link {
+        display: block;
+        padding: 8px 15px;
+        color: #eebb88;
+        text-decoration: none;
+        font-size: 14px;
+        transition: background 0.3s;
+    }
+    .menu-link:hover {
+        background-color: #5d3a22;
+        color: #fff;
+    }
+    .menu-link i {
+        font-size: 6px;
+        margin-right: 8px;
+        vertical-align: middle;
+    }
+</style>

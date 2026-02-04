@@ -1,0 +1,66 @@
+@model Mln111.Models.Article
+
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="article-details">
+    <h2 style="color: #bfa15f; font-weight: bold; margin-bottom: 20px;">@Model.Title</h2>
+    
+    <div class="row mb-4" style="background-color: #f9f9f9; padding: 15px; border-radius: 5px;">
+        <div class="col-md-3">
+             <img src="@(string.IsNullOrEmpty(Model.ImageUrl) ? "https://via.placeholder.com/200x300" : (Model.ImageUrl.StartsWith("http") || Model.ImageUrl.StartsWith("/") ? Model.ImageUrl : "/img/" + Model.ImageUrl))" class="img-fluid border" alt="@Model.Title">
+        </div>
+        <div class="col-md-9">
+             <ul class="list-unstyled" style="font-size: 1rem;">
+                 @if(!string.IsNullOrEmpty(Model.AuthorName)) { <li><strong>Tác giả:</strong> @Model.AuthorName</li> }
+             </ul>
+        </div>
+    </div>
+
+    <div class="article-content">
+        @Html.Raw(Model.Content)
+    </div>
+</div>
+
+<hr style="margin-top: 30px; border-top: 1px solid #d4c8b0;" />
+
+<!-- Comments Section -->
+<div style="background-color: #fdfdf0; padding: 20px; border: 1px solid #e1d8c0;">
+    <h4 style="background-color: #3b2816; color: #fff; padding: 10px; margin-top: 0; font-size: 16px; font-weight: bold; text-transform: uppercase;">Ý Kiến Bạn Đọc</h4>
+
+    <!-- Comment Form -->
+    <form asp-action="AddComment" method="post" style="margin-bottom: 30px;">
+        <input type="hidden" name="ArticleId" value="@Model.Id" />
+        <div class="row mb-2">
+            <div class="col-md-6">
+                <input type="text" name="AuthorName" class="form-control" placeholder="Họ tên" required style="border: 1px solid #e1d8c0; border-radius: 0;">
+            </div>
+            <div class="col-md-6">
+                <input type="email" name="Email" class="form-control" placeholder="Email" style="border: 1px solid #e1d8c0; border-radius: 0;">
+            </div>
+        </div>
+        <div class="mb-2">
+            <textarea name="Content" class="form-control" rows="4" placeholder="Ý kiến của bạn" required style="border: 1px solid #e1d8c0; border-radius: 0; background-color: #fffbe6;"></textarea>
+        </div>
+        <div class="text-end">
+            <button type="submit" class="btn" style="background-color: #3b2816; color: #fff; border-radius: 3px; padding: 5px 20px; font-weight: bold;">GỬI</button>
+        </div>
+    </form>
+
+    <!-- Comments List -->
+    @if (Model.Comments != null && Model.Comments.Any())
+    {
+        @foreach (var comment in Model.Comments)
+        {
+            <div class="mb-3 pb-3" style="border-bottom: 1px dashed #ccc;">
+                <div style="font-weight: bold; color: #8B4513;">@comment.AuthorName <span class="text-muted" style="font-weight: normal; font-size: 0.85em;">- @comment.CreatedDate?.ToString("dd/MM/yyyy HH:mm")</span></div>
+                <div style="color: #333; margin-top: 5px;">@comment.Content</div>
+            </div>
+        }
+    }
+    else
+    {
+        <p class="text-muted fst-italic">Chưa có ý kiến nào. Hãy là người đầu tiên bình luận!</p>
+    }
+</div>

@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.4">
+       <PrivateAssets>all</PrivateAssets>
+       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\img\an-hue-suc-manh.jpg" />
+    <None Include="wwwroot\img\cac-gioi-menh-lien-he-voi-nhan-duc-suc-manh.jpg" />
+    <None Include="wwwroot\img\cac-khai-niem-then-chot.jpg" />
+    <None Include="wwwroot\img\dinh-nghia.jpg" />
+    <None Include="wwwroot\img\khai-sang-la-gi.jpg" />
+    <None Include="wwwroot\img\narratologie-nen-dich-la-tu-su-hoc-hay-tran-thuat-hoc.jpg" />
+    <None Include="wwwroot\img\nguy-tin.jpg" />
+    <None Include="wwwroot\img\niem-tin-cua-su-nguy-tin.jpg" />
+    <None Include="wwwroot\img\phung-du.jpg" />
+    <None Include="wwwroot\img\su-hinh-thanh-tam-doan-luan-chuong-i.jpg" />
+    <None Include="wwwroot\img\su-hinh-thanh-tam-doan-luan-chuong-ii.jpg" />
+    <None Include="wwwroot\img\su-hinh-thanh-tam-doan-luan-chuong-iii.jpg" />
+    <None Include="wwwroot\img\su-hinh-thanh-tam-doan-luan-chuong-iv.jpg" />
+    <None Include="wwwroot\img\su-nhay-vot-cua-con-nguoi.jpg" />
+    <None Include="wwwroot\img\su-ninh-bo.jpg" />
+    <None Include="wwwroot\img\the-nao-la-chan-ly.jpg" />
+    <None Include="wwwroot\img\thuc-tai-va-nhan-thuc.jpg" />
+    <None Include="wwwroot\img\thuyet-duy-nghiem.jpg" />
+    <None Include="wwwroot\img\thuyet-vo-than-.jpg" />
+    <None Include="wwwroot\img\tinh-bang-huu-hay-tinh-hoa-nha.jpg" />
+    <None Include="wwwroot\img\tu-bien-minh-cho-su-hien-huu-den-bien-ho-cho-tri-thuc-mot-khao-khat-lam-nguoi.jpg" />
+    <None Include="wwwroot\img\tu-do-va-trach-nhiem.jpg" />
+    <None Include="wwwroot\img\tu-hien-tuong-hoc-den-chu-nghia-marx.jpg" />
+    <None Include="wwwroot\img\van-de-gia-tri-dat-ra-nhu-the-nao.jpg" />
+    <None Include="wwwroot\img\van-de-nhan-thuc.jpg" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,40 @@
+@model IEnumerable<Mln111.Models.Article>
+@{
+    ViewData["Title"] = "Trang Chủ";
+}
+
+<div class="section-header">
+    <h3 style="border-bottom: 2px solid #8B4513; color: #8B4513; padding-bottom: 10px; margin-bottom: 20px;">
+        Sách mới phát hành
+    </h3>
+</div>
+
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 article-card" style="border: 1px solid #e0d0b0;">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="@(string.IsNullOrEmpty(item.ImageUrl) ? "https://via.placeholder.com/150x200" : (item.ImageUrl.StartsWith("http") || item.ImageUrl.StartsWith("/") ? item.ImageUrl : "/img/" + item.ImageUrl))" class="img-fluid rounded-start" alt="@item.Title" style="width:100%; height: auto; object-fit:cover;">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a href="/Articles/Details/@item.Id" style="color: #8B4513; text-decoration: none; font-weight: bold;">@item.Title</a>
+                            </h5>
+                            @if (!string.IsNullOrEmpty(item.AuthorName))
+                            {
+                                <p class="card-text mb-1"><small class="text-muted">Tác giả: @item.AuthorName</small></p>
+                            }
+                            <p class="card-text" style="font-size: 0.9rem; color: #555;">
+                                @(item.Summary?.Length > 100 ? item.Summary.Substring(0, 100) + "..." : item.Summary)
+                            </p>
+                            <p class="card-text"><small class="text-muted">@item.CreatedDate?.ToString("dd/MM/yyyy HH:mm")</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

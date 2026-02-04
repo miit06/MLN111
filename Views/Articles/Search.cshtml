@@ -1,0 +1,37 @@
+@model IEnumerable<Mln111.Models.Article>
+
+@{
+    ViewData["Title"] = "Kết quả tìm kiếm: " + ViewData["Keyword"];
+}
+
+<h2 class="mb-4" style="color: #bfa15f; border-bottom: 1px solid #eee; padding-bottom: 10px;">
+    Kết quả tìm kiếm cho: "@ViewData["Keyword"]" (@Model.Count())
+</h2>
+
+@if (!Model.Any())
+{
+    <p class="text-muted">Không tìm thấy bài viết nào phù hợp.</p>
+}
+else
+{
+    <div class="row">
+        @foreach (var item in Model)
+        {
+           <div class="col-12 mb-3">
+                <div class="d-flex">
+                    <div class="flex-shrink-0">
+                        <img src="@(string.IsNullOrEmpty(item.ImageUrl) ? "https://via.placeholder.com/100" : (item.ImageUrl.StartsWith("http") || item.ImageUrl.StartsWith("/") ? item.ImageUrl : "/img/" + item.ImageUrl))" style="width: 100px; height: auto;" alt="...">
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h5 class="mt-0"><a href="/Articles/Details/@item.Id" style="color: #8B4513; text-decoration: none;">@item.Title</a></h5>
+                        <p class="mb-1 text-muted" style="font-size: 0.9em;">@item.CreatedDate?.ToString("dd/MM/yyyy HH:mm")</p>
+                        <p>
+                             @(item.Summary?.Length > 150 ? item.Summary.Substring(0, 150) + "..." : item.Summary)
+                        </p>
+                    </div>
+                </div>
+                <hr />
+           </div>
+        }
+    </div>
+}

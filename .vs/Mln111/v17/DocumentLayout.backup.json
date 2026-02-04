@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\views\\articles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:views\\articles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\wwwroot\\img\\ly-thuyet-hanh-dong.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:wwwroot\\img\\ly-thuyet-hanh-dong.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|c:\\users\\miit\\documents\\prn323\\mln111\\views\\shared\\components\\categorymenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8795D8BC-EB4E-456B-BD05-6CE0EA9BE7B7}|Mln111.csproj|solutionrelative:views\\shared\\components\\categorymenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Models\\Comment.cs",
+              "RelativeToolTip": "Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T04:12:11.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ly-thuyet-hanh-dong.jpg - Bitmap [292x240, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\wwwroot\\img\\ly-thuyet-hanh-dong.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\img\\ly-thuyet-hanh-dong.jpg",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\wwwroot\\img\\ly-thuyet-hanh-dong.jpg - Bitmap [292x240, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\img\\ly-thuyet-hanh-dong.jpg - Bitmap [292x240, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-02-04T04:12:02.143Z",
+              "EditorCaption": " - Bitmap [292x240, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticlesController.cs",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Controllers\\ArticlesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArticlesController.cs",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Controllers\\ArticlesController.cs",
+              "RelativeToolTip": "Controllers\\ArticlesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T04:05:58.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T03:03:33.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Shared\\Components\\CategoryMenu\\Default.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Components\\CategoryMenu\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Shared\\Components\\CategoryMenu\\Default.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Components\\CategoryMenu\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T03:03:28.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T03:03:12.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Articles\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Articles\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\Views\\Articles\\Details.cshtml",
+              "RelativeToolTip": "Views\\Articles\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T08:30:48.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Miit\\Documents\\Prn323\\Mln111\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-02T13:34:54.225Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
